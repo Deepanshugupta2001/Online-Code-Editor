@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="codeeditor">
+            <div class="editor-panel">
+                <div class="editor-header">
+                    <span class="lang-badge lang-html">HTML</span>
+                    <div class="btn-group">
+                        <button id="dhtml" class="editor-btn btn-download">Download</button>
+                        <button class="chtml editor-btn btn-clear">Clear</button>
+                    </div>
+                </div>
+                <div class="htmleditor"><textarea id="htmlinput"></textarea></div>
+            </div>
+            <div class="editor-panel">
+                <div class="editor-header">
+                    <span class="lang-badge lang-css">CSS</span>
+                    <div class="btn-group">
+                        <button id="dcss" class="editor-btn btn-download">Download</button>
+                        <button class="ccss editor-btn btn-clear">Clear</button>
+                    </div>
+                </div>
+                <div class="csseditor"><textarea id="cssinput"></textarea></div>
+            </div>
+            <div class="editor-panel">
+                <div class="editor-header">
+                    <span class="lang-badge lang-js">JAVASCRIPT</span>
+                    <div class="btn-group">
+                        <button id="RunJs" class="editor-btn btn-run">Run</button>
+                        <button id="djs" class="editor-btn btn-download">Download</button>
+                        <button class="cjs editor-btn btn-clear">Clear</button>
+                    </div>
+                </div>
+                <div class="jseditor"><textarea id="jsinput"></textarea></div>
+            </div>
+        </div>
+        <div class="outputpanels">
+            <div class="output-panel">
+                <div class="output-header">Output</div>
+                <div class="outhtmlcss">
+                    <iframe id="htmlcss" class="output-iframe"></iframe>
+                </div>
+            </div>
+            <div class="output-panel">
+                <div class="output-header">Console</div>
+                <div class="console-output">
+                    <div id="jsconsole"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/mode/htmlmixed/htmlmixed.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/mode/css/css.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/addon/edit/matchbrackets.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closetag.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/javascript/javascript.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
